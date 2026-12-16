@@ -13,6 +13,9 @@ is Spam or Not Spam using Machine Learning.
 - Naive Bayes
 - TF-IDF
 
+**Live Demo:** [Click Here](https://spam-message-detection-hzmcuzyuqbkgu6uftrca6b.streamlit.app/)
+An AI-based SMS Spam Detection application using Python, Machine Learning and Streamlit.
+
 ## How to Run
 
 1. Install requirements:
